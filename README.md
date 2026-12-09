@@ -1,54 +1,16 @@
-# Kitchi
+# kitchi
 
-This template should help get you started developing with Vue 3 in Vite.
+**Planifiez vos repas, cuisinez avec ce que vous avez déjà et faites vos courses sans rien oublier.**
 
-## Recommended IDE Setup
+Offline Meal Planner est un projet d’application de planification des repas conçu pour vous aider à mieux utiliser le contenu de votre réfrigérateur et de vos placards. À partir des ingrédients disponibles, l’application pourra proposer des idées de recettes adaptées à vos envies et au nombre de personnes, puis ajouter à votre liste de courses les ingrédients manquants.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+> Projet en développement — première version (V1 + semainier de la V2) disponible.
 
-## Recommended Browser Setup
+## Lancer le projet
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
-npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
+npm run dev      # développement
+npm run build    # production (dossier dist/, installable en PWA et utilisable hors ligne)
+npm run preview  # tester le build
 ```
