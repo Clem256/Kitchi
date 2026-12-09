@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  
+  <rect width="512" height="512" fill="#F4EFE0" />
+
+  
+  <path d="M 183 222 C 183 175 212 142 252 135 C 248 122 260 112 271 117 C 280 121 282 132 275 139 C 282 142 288 146 293 151 C 266 168 250 194 248 222 Z" fill="#89A86E" />
+  
+  
+  <path d="M 204 206 C 207 177 226 157 252 150" fill="none" stroke="#F4EFE0" stroke-width="7" stroke-linecap="round" />
+
+  
+  <path d="M 255 222 C 254 176 286 144 339 143 C 340 194 307 222 255 222 Z" fill="#89A86E" />
+  
+  
+  <path d="M 262 215 Q 286 184 323 160" fill="none" stroke="#F4EFE0" stroke-width="6.5" stroke-linecap="round" />
+
+  
+  <path d="M 155 232 Q 163 226 181 233 L 331 233 Q 349 226 357 232 Q 361 238 352 243 L 331 245 L 331 271 A 26 26 0 0 1 305 297 L 207 297 A 26 26 0 0 1 181 271 L 181 245 L 160 243 Q 151 238 155 232 Z" fill="#D46635" />
+
+  
+  <text x="256" y="376" text-anchor="middle" font-family="&#39;Plus Jakarta Sans&#39;, &#39;Inter&#39;, system-ui, -apple-system, sans-serif" font-weight="800" font-size="78" letter-spacing="-1.5" fill="#D46635">Kitchi</text>
+</svg>
